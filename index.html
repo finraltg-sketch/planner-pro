@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#5B86E5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Planner">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Planner Pro</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+<header>
+
+<div class="headerTop">
+
+<h1>📅 Planner Pro</h1>
+
+<button id="themeButton">
+🌙
+</button>
+
+</div>
+
+<p id="greeting"></p>
+
+<input
+id="searchInput"
+type="text"
+placeholder="🔍 Поиск задачи">
+
+</header>
+
+<div class="card addCard">
+
+<input
+id="taskInput"
+type="text"
+placeholder="Что нужно сделать?">
+
+<div class="bottomRow">
+
+<input
+id="timeInput"
+type="time">
+
+<button id="addButton">
+
+➕
+
+</button>
+
+</div>
+
+</div>
+
+<h2>
+
+Сегодня
+
+</h2>
+
+<div id="taskList">
+
+</div>
+
+<div class="progressCard">
+
+<div class="progressText">
+
+Выполнено
+
+<span id="counter">
+
+0/0
+
+</span>
+
+</div>
+
+<div class="progress">
+
+<div id="progressBar"></div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
